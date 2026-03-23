@@ -1,9 +1,12 @@
-import { StyleSheet,Text,View } from "react-native";
+import { StyleSheet,Text,View,Button } from "react-native";
  
-export default function Login(){
+export default function Login({navigation}){
     return(
         <View style={styles.container}>
             <Text>Olá, realize o login</Text>
+            <Button title="Voltar"
+                onPress={()=>navigation.goBack()}
+            />
         </View>
     )
 }
